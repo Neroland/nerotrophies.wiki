@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotrophies/collections/>
+
 # Collections
 
 A collection is a named set of trophies, for example **Astronaut**: set foot on every Nerospace world. Completing a

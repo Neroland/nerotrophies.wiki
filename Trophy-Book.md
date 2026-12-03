@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotrophies/trophy-book/>
+
 # Trophy Book
 
 The Trophy Book is your record of every trophy you can earn and every one you hold. It is crafted (shapeless: book,

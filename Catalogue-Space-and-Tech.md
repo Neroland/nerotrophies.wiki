@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotrophies/catalogue-space-and-tech/>
+
 # Catalogue: Space and Tech
 
 Trophies for Nerospace, Nerotech, NeroPower and NeroLogistics. Each one appears only when its mod is installed.

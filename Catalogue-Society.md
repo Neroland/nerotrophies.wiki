@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotrophies/catalogue-society/>
+
 # Catalogue: Society
 
 Trophies for NeroEconomy, NeroFactions, NeroColonies, NeroSecurity, NeroEvents and NeroQuests. Each one appears only when its mod is installed.

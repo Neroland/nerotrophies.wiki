@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotrophies/tiers/>
+
 # Tiers
 
 Every trophy has one of four tiers. The tier sets the trophy's model, its colour, its award sound and toast, and how a

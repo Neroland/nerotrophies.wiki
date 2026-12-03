@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotrophies/catalogue-life-and-world/>
+
 # Catalogue: Life and World
 
 Trophies for NeroCreatures, NeroAgriculture, NeroCompanion and NeroRuins. Each one appears only when its mod is installed.

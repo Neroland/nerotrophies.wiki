@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotrophies/catalogue-core-and-vanilla/>
+
 # Catalogue: Core and Vanilla
 
 Trophies that need nothing but Neroland Core and NeroTrophies: vanilla milestones, Core milestones and NeroTrophies' own. A Core-only server can earn the vanilla and NeroTrophies ones.

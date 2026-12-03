@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotrophies/privacy/>
+
 # Privacy
 
 NeroTrophies follows the Neroland family's privacy rules (POPIA and GDPR): store as little as possible, keep it no

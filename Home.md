@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotrophies/>
+
 # NeroTrophies
 
 NeroTrophies is the cross-mod achievement layer of the Neroland mod family. It listens for milestones from every Nero

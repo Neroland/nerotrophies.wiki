@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotrophies/display-blocks/>
+
 # Display Blocks
 
 NeroTrophies adds one trophy block and five display blocks. The Display Pedestal, both cabinets and the Trophy Plaque

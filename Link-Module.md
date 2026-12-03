@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotrophies/link-module/>
+
 # Link Module
 
 NeroTrophies registers the `nerotrophies` module (schema 1) with Neroland Core's link API. The NeroLink bridge mod

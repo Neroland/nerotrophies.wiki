@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotrophies/adding-trophies/>
+
 # Adding Trophies
 
 Trophies and collections are plain JSON in a datapack or a mod's resources. The format belongs to **Neroland Core**

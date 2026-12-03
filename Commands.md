@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotrophies/commands/>
+
 # Commands
 
 Everything is under `/nerotrophies`. Output about a player goes only to the person who ran the command, and nothing

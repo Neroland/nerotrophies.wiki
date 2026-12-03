@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotrophies/catalogue-play-and-craft/>
+
 # Catalogue: Play and Craft
 
 Trophies for NeroDecor, NeroNotes, NeroArcade, NeroMaps and NeroLink. Each one appears only when its mod is installed.
